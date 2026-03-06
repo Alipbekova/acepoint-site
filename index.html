@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+<meta charset="UTF-8">
+<title>AcePoint | Новости тенниса</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>AcePoint</h1>
+<p>Информационный сайт о теннисных турнирах</p>
+</header>
+
+<nav>
+<button onclick="showSection('home')">Главная</button>
+<button onclick="showSection('news')">Новости</button>
+<button onclick="showSection('tournaments')">Турниры</button>
+<button onclick="showSection('contact')">Контакты</button>
+</nav>
+
+<main>
+
+<section id="home" class="page">
+<h2>Добро пожаловать</h2>
+<p>Это информационный сайт о теннисных турнирах.</p>
+</section>
+
+<section id="news" class="page hidden">
+<h2>Новости</h2>
+
+<div class="card">
+<h3>Турнир в Алматы</h3>
+<p>Проходит детский турнир до 10 лет.</p>
+</div>
+
+</section>
+
+<section id="tournaments" class="page hidden">
+<h2>Турниры</h2>
+
+<ul>
+<li>15 апреля — Алматы</li>
+<li>20 мая — Астана</li>
+</ul>
+
+</section>
+
+<section id="contact" class="page hidden">
+<h2>Контакты</h2>
+<p>Email: info@acepoint.kz</p>
+</section>
+
+</main>
+
+<footer>
+<p>© 2026 AcePoint</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
